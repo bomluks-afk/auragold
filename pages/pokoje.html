@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokoje &amp; Suity | AuraGold Hotel Praha</title>
+  <meta name="description" content="Luxusní pokoje a suity hotelu AuraGold Praha – Deluxe Room, Premium Suite a Royal Penthouse s výhledem na Pražský hrad.">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .pokoj-blok {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+      max-width: 1180px;
+      margin: 0 auto 6rem auto;
+    }
+    .pokoj-blok:last-child { margin-bottom: 0; }
+    .pokoj-blok.reverse { direction: rtl; }
+    .pokoj-blok.reverse > * { direction: ltr; }
+    .pokoj-foto {
+      width: 100%;
+      height: 420px;
+      overflow: hidden;
+      border: 1px solid var(--okraj);
+      position: relative;
+      flex-shrink: 0;
+    }
+    .pokoj-foto img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .pokoj-foto::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0; height: 3px;
+      background: linear-gradient(to right, transparent, var(--zlata), transparent);
+    }
+    @media (max-width: 900px) {
+      .pokoj-blok { grid-template-columns: 1fr; gap: 2rem; direction: ltr; }
+      .pokoj-blok.reverse { direction: ltr; }
+    }
+  </style>
+</head>
+<body>
+
+<header id="zahlavi">
+  <a href="../index.html" class="logo">Aura<span>Gold</span></a>
+  <nav id="hlavni-nav">
+    <ul>
+      <li><a href="../index.html">Úvod</a></li>
+      <li><a href="pokoje.html" class="aktivni">Pokoje &amp; Suity</a></li>
+      <li><a href="restaurace.html">Restaurace</a></li>
+      <li><a href="galerie.html">Galerie</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+  </nav>
+  <a href="kontakt.html" class="nav-rezervace">Rezervovat</a>
+  <button class="hamburger" id="hamburger" aria-label="Otevřít navigaci">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<div class="pokoje-hero">
+  <span class="znacka">Ubytování</span>
+  <h1>Pokoje &amp; <em style="font-style:italic; color:var(--zlata);">Suity</em></h1>
+  <div class="zlata-cara stred"></div>
+  <p class="text-dim" style="max-width:520px; margin:0 auto; font-size:0.88rem;">
+    Každý z našich 47 pokojů a suit byl navržen s maximální péčí o každý detail,
+    aby nabídl dokonalý komfort a výjimečnou atmosféru v historickém srdci Prahy.
+  </p>
+</div>
+
+<div class="pokoje-seznam">
+
+  <div class="pokoj-blok">
+    <div class="pokoj-foto">
+      <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=900&q=80"
+           alt="Deluxe Room – luxusní ložnice s king size postelí">
+    </div>
+    <div>
+      <span class="znacka">Klasický pokoj</span>
+      <h2>Deluxe Room</h2>
+      <div class="zlata-cara"></div>
+      <p>Náš vstupní pokoj kategorie Deluxe nabízí 32 m² výjimečného komfortu. Pokoj je zařízen ručně vybranými antickými doplňky, které ladí s moderními technologiemi.</p>
+      <p>Koupelna s italskými mramorovými obklady nabízí sprchový kout nebo vanu Jacuzzi. Každý Deluxe Room má výhled do historického nádvoří nebo do tichých uliček Malé Strany.</p>
+      <div class="vlastnosti">
+        <span class="vlastnost">32 m²</span>
+        <span class="vlastnost">King size postel</span>
+        <span class="vlastnost">Mramorová koupelna</span>
+        <span class="vlastnost">Smart TV 55"</span>
+        <span class="vlastnost">Klimatizace</span>
+        <span class="vlastnost">Mini bar</span>
+        <span class="vlastnost">Wi-Fi zdarma</span>
+        <span class="vlastnost">Snídaně v ceně</span>
+      </div>
+      <div class="cena-blok">
+        <span class="cena-hlavni">4 900 Kč</span>
+        <span class="cena-poznamka">za noc / 2 osoby</span>
+      </div>
+      <a href="kontakt.html" class="btn btn-plny">Rezervovat pokoj</a>
+    </div>
+  </div>
+
+  <div class="pokoj-blok reverse">
+    <div class="pokoj-foto">
+      <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=900&q=80"
+           alt="Premium Suite – obývací pokoj s výhledem na Pražský hrad">
+    </div>
+    <div>
+      <span class="znacka">Prémiový pokoj</span>
+      <h2>Premium Suite</h2>
+      <div class="zlata-cara"></div>
+      <p>Premium Suite o rozloze 65 m² nabízí oddělený obývací pokoj, luxusní ložnici a soukromou terasu s výhledem na Pražský hrad. Suite je vybavena originálními uměleckými díly českých autorů.</p>
+      <p>K dispozici je vana Jacuzzi, neomezený přístup do Wellness &amp; Spa centra a denní servis šampaňského. Zahrnuje také transfery z letiště Václava Havla.</p>
+      <div class="vlastnosti">
+        <span class="vlastnost">65 m²</span>
+        <span class="vlastnost">Obývací pokoj</span>
+        <span class="vlastnost">Privátní terasa</span>
+        <span class="vlastnost">Výhled na Hrad</span>
+        <span class="vlastnost">Vana Jacuzzi</span>
+        <span class="vlastnost">Přístup do Spa</span>
+        <span class="vlastnost">Transfer z letiště</span>
+        <span class="vlastnost">Šampaňské uvítání</span>
+      </div>
+      <div class="cena-blok">
+        <span class="cena-hlavni">8 900 Kč</span>
+        <span class="cena-poznamka">za noc / 2 osoby</span>
+      </div>
+      <a href="kontakt.html" class="btn btn-plny">Rezervovat suite</a>
+    </div>
+  </div>
+
+  <div class="pokoj-blok">
+    <div class="pokoj-foto">
+      <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=900&q=80"
+           alt="Royal Penthouse – střešní terasa s výhledem na Prahu">
+    </div>
+    <div>
+      <span class="znacka">Nejvyšší kategorie</span>
+      <h2>Royal Penthouse</h2>
+      <div class="zlata-cara"></div>
+      <p>Royal Penthouse je naším nejexkluzivnějším ubytováním – 140 m² luxusu ve dvou podlažích s 360° výhledem na zlaté věže Prahy. Zahrnuje dvě ložnice, privátní jídelnu a plně vybavenou kuchyni.</p>
+      <p>Střešní terasa s bazénem Jacuzzi je nezapomenutelným zážitkem. K dispozici je nepřetržitý Butler servis, soukromý řidič a možnost privátního dinneru přímo v penthausu.</p>
+      <div class="vlastnosti">
+        <span class="vlastnost">140 m²</span>
+        <span class="vlastnost">2 ložnice</span>
+        <span class="vlastnost">Střešní terasa</span>
+        <span class="vlastnost">360° výhled</span>
+        <span class="vlastnost">Jacuzzi na střeše</span>
+        <span class="vlastnost">Butler 24/7</span>
+        <span class="vlastnost">Privátní řidič</span>
+        <span class="vlastnost">Privátní dining</span>
+      </div>
+      <div class="cena-blok">
+        <span class="cena-hlavni">22 000 Kč</span>
+        <span class="cena-poznamka">za noc / 4 osoby</span>
+      </div>
+      <a href="kontakt.html" class="btn btn-plny">Rezervovat penthouse</a>
+    </div>
+  </div>
+
+</div>
+
+<section style="background:var(--seda); padding:5rem 3rem;">
+  <div class="container">
+    <div class="sekce-hlavicka stred">
+      <span class="znacka">Podmínky pobytu</span>
+      <h2>Důležité informace</h2>
+      <div class="zlata-cara stred"></div>
+    </div>
+    <table class="tabulka-vybaveni">
+      <thead>
+      <tr><th>Informace</th><th>Podrobnosti</th></tr>
+      </thead>
+      <tbody>
+      <tr><td>Check-in</td><td>od 15:00 hod.</td></tr>
+      <tr><td>Check-out</td><td>do 12:00 hod.</td></tr>
+      <tr><td>Storno podmínky</td><td>Zdarma do 48 hodin před příjezdem</td></tr>
+      <tr><td>Domácí mazlíčci</td><td>Povoleni po domluvě (příplatek 500 Kč/noc)</td></tr>
+      <tr><td>Kouření</td><td>Nekuřácký hotel – kouření pouze na vyhrazených místech</td></tr>
+      <tr><td>Parkování</td><td>Privátní garáž k dispozici (500 Kč/den)</td></tr>
+      <tr><td>Přistýlka</td><td>Možná po domluvě (1 200 Kč/noc)</td></tr>
+      <tr><td>Věková hranice</td><td>Hosté musí být starší 18 let</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<footer>
+  <div class="paticka-grid">
+    <div class="paticka-brand">
+      <div class="logo">Aura<span>Gold</span></div>
+      <p>Luxusní pětihvězdičkový hotel v historickém centru Prahy. Výjimečný komfort a dokonalý servis od roku 2008.</p>
+    </div>
+    <div class="paticka-sloupec">
+      <h2>Navigace</h2>
+      <ul>
+        <li><a href="../index.html">Úvod</a></li>
+        <li><a href="pokoje.html">Pokoje &amp; Suity</a></li>
+        <li><a href="restaurace.html">Restaurace</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </div>
+    <div class="paticka-sloupec">
+      <h2>Ubytování</h2>
+      <ul>
+        <li><a href="pokoje.html">Deluxe Room</a></li>
+        <li><a href="pokoje.html">Premium Suite</a></li>
+        <li><a href="pokoje.html">Royal Penthouse</a></li>
+        <li><a href="kontakt.html">Rezervace</a></li>
+      </ul>
+    </div>
+    <div class="paticka-sloupec">
+      <h2>Kontakt</h2>
+      <ul>
+        <li><a href="kontakt.html">Malostranské nám. 12</a></li>
+        <li><a href="kontakt.html">118 00 Praha 1</a></li>
+        <li><a href="tel:+420221000111">+420 221 000 111</a></li>
+        <li><a href="mailto:info@auragold.cz">info@auragold.cz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="paticka-spodek">
+    <p>© 2024 AuraGold Hotel Praha. Všechna práva vyhrazena. | Poslední aktualizace: prosinec 2024 | <a href="mailto:info@auragold.cz">info@auragold.cz</a></p>
+    <p class="poznamka-student">Studentský zápočtový projekt – předmět TNPW1 | Univerzita Hradec Králové</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('hamburger').addEventListener('click', () => {
+    document.getElementById('hlavni-nav').classList.toggle('otevrena');
+  });
+</script>
+</body>
+</html>

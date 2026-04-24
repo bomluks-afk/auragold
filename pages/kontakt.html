@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt &amp; Rezervace | AuraGold Hotel Praha</title>
+  <meta name="description" content="Kontaktujte hotel AuraGold Praha nebo rezervujte svůj pobyt online. Recepce k dispozici 24 hodin denně.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+
+<header id="zahlavi">
+  <a href="../index.html" class="logo">Aura<span>Gold</span></a>
+  <nav id="hlavni-nav">
+    <ul>
+      <li><a href="../index.html">Úvod</a></li>
+      <li><a href="pokoje.html">Pokoje &amp; Suity</a></li>
+      <li><a href="restaurace.html">Restaurace</a></li>
+      <li><a href="galerie.html">Galerie</a></li>
+      <li><a href="kontakt.html" class="aktivni">Kontakt</a></li>
+    </ul>
+  </nav>
+  <a href="kontakt.html" class="nav-rezervace">Rezervovat</a>
+  <button class="hamburger" id="hamburger" aria-label="Otevřít navigaci">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+
+<div class="kontakt-hero">
+  <span class="znacka">Kontakt &amp; Rezervace</span>
+  <h1>Jsme tu <em style="font-style:italic; color:var(--zlata);">pro vás</em></h1>
+  <div class="zlata-cara stred"></div>
+  <p class="text-dim" style="max-width:460px; margin:0 auto; font-size:0.88rem;">
+    Recepce hotelu je k dispozici 24 hodin denně. Napište nám nebo zavolejte –
+    rádi vám pomůžeme s rezervací a zodpovíme veškeré dotazy.
+  </p>
+</div>
+
+
+<div class="kontakt-rozlozeni">
+
+
+  <div class="kontakt-info">
+    <span class="znacka">Informace</span>
+    <h2>Kde nás<br>najdete</h2>
+    <div class="zlata-cara"></div>
+
+    <div class="kontakt-blok">
+      <div class="kontakt-nadpis">Adresa</div>
+      <p>Malostranské náměstí 12<br>118 00 Praha 1 – Malá Strana<br>Česká republika</p>
+    </div>
+
+    <div class="kontakt-blok">
+      <div class="kontakt-nadpis">Telefon</div>
+      <p>
+        <a href="tel:+420221000111">+420 221 000 111</a><br>
+        <span style="font-size:0.76rem; color:var(--text-dim);">Recepce 24 hodin denně</span>
+      </p>
+    </div>
+
+    <div class="kontakt-blok">
+      <div class="kontakt-nadpis">E-mail</div>
+      <p>
+        <a href="mailto:info@auragold.cz">info@auragold.cz</a><br>
+        <a href="mailto:rezervace@auragold.cz">rezervace@auragold.cz</a>
+      </p>
+    </div>
+
+    <div class="kontakt-blok">
+      <div class="kontakt-nadpis">Check-in / Check-out</div>
+      <p>Check-in: od 15:00 hod.<br>Check-out: do 12:00 hod.</p>
+    </div>
+
+    <div class="kontakt-blok">
+      <div class="kontakt-nadpis">Jak se k nám dostat</div>
+      <p style="font-size:0.82rem; line-height:1.9;">
+        Metro: stanice Malostranská (linka A)<br>
+        Tram: č. 12, 20, 22 – zastávka Malostranské nám.<br>
+        Auto: privátní garáž přímo v budově hotelu
+      </p>
+    </div>
+  </div>
+
+  <div class="formular-obal">
+    <span class="znacka">Online rezervace</span>
+    <h2>Rezervujte<br>svůj pobyt</h2>
+    <div class="zlata-cara"></div>
+
+    <form id="rezervacni-formular" novalidate>
+      <div class="form-mrizka">
+
+        <div class="form-skupina">
+          <label for="jmeno">Jméno *</label>
+          <input type="text" id="jmeno" name="jmeno" placeholder="Vaše jméno" required>
+        </div>
+
+        <div class="form-skupina">
+          <label for="prijmeni">Příjmení *</label>
+          <input type="text" id="prijmeni" name="prijmeni" placeholder="Vaše příjmení" required>
+        </div>
+
+        <div class="form-skupina">
+          <label for="email">E-mail *</label>
+          <input type="email" id="email" name="email" placeholder="vas@email.cz" required>
+        </div>
+
+        <div class="form-skupina">
+          <label for="telefon">Telefon</label>
+          <input type="tel" id="telefon" name="telefon" placeholder="+420 000 000 000">
+        </div>
+
+        <div class="form-skupina">
+          <label for="prijezd">Datum příjezdu *</label>
+          <input type="date" id="prijezd" name="prijezd" required>
+        </div>
+
+        <div class="form-skupina">
+          <label for="odjezd">Datum odjezdu *</label>
+          <input type="date" id="odjezd" name="odjezd" required>
+        </div>
+
+        <div class="form-skupina">
+          <label for="pokoj">Typ pokoje *</label>
+          <select id="pokoj" name="pokoj" required>
+            <option value="" disabled selected>Vyberte typ pokoje</option>
+            <option value="deluxe">Deluxe Room – od 4 900 Kč/noc</option>
+            <option value="premium">Premium Suite – od 8 900 Kč/noc</option>
+            <option value="penthouse">Royal Penthouse – od 22 000 Kč/noc</option>
+          </select>
+        </div>
+
+        <div class="form-skupina">
+          <label for="osoby">Počet osob *</label>
+          <select id="osoby" name="osoby" required>
+            <option value="" disabled selected>Počet hostů</option>
+            <option value="1">1 osoba</option>
+            <option value="2">2 osoby</option>
+            <option value="3">3 osoby</option>
+            <option value="4">4 osoby</option>
+          </select>
+        </div>
+
+        <div class="form-skupina cela">
+          <label for="pozadavky">Zvláštní požadavky</label>
+          <textarea id="pozadavky" name="pozadavky" placeholder="Napište nám o vašich preferencích, oslavách nebo speciálních přáních..."></textarea>
+        </div>
+
+        <div class="form-skupina cela form-odeslat">
+          <button type="submit" class="btn btn-plny" style="width:100%; cursor:pointer;">
+            Odeslat rezervační poptávku
+          </button>
+          <p class="form-poznamka">* Povinná pole. Do 24 hodin vás kontaktujeme s potvrzením a platebními informacemi.</p>
+        </div>
+
+      </div>
+    </form>
+
+    <div class="uspech-zprava" id="uspech-zprava">
+      ✦ &nbsp; Děkujeme! Vaše poptávka byla odeslána. Brzy se vám ozveme na uvedený e-mail.
+    </div>
+  </div>
+</div>
+
+
+<section style="background:var(--cerna); padding:5rem 3rem;">
+  <div class="container">
+    <div class="sekce-hlavicka stred">
+      <span class="znacka">Lokace</span>
+      <h2>Praha, Malá Strana</h2>
+      <div class="zlata-cara stred"></div>
+      <p class="text-dim" style="font-size:0.86rem; max-width:500px; margin:0 auto 2.5rem;">
+        Hotel AuraGold se nachází na Malostranském náměstí v samém srdci historické Prahy,
+        v docházkové vzdálenosti od Pražského hradu, Karlova mostu a dalších pamětihodností.
+      </p>
+    </div>
+    <div style="height:320px; background:var(--seda); border:1px solid var(--okraj); display:flex; align-items:center; justify-content:center; flex-direction:column; gap:1rem;">
+      <div style="font-size:3rem;">📍</div>
+      <p class="text-dim" style="font-size:0.84rem; text-align:center;">
+        Malostranské náměstí 12, Praha 1<br>
+        <a href="https://maps.google.com/?q=Malostranské+náměstí+12+Praha" target="_blank" rel="noopener noreferrer"
+           style="color:var(--zlata); font-size:0.76rem; letter-spacing:0.1em;">
+          Otevřít v Google Maps →
+        </a>
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<footer>
+  <div class="paticka-grid">
+    <div class="paticka-brand">
+      <div class="logo">Aura<span>Gold</span></div>
+      <p>Luxusní pětihvězdičkový hotel v historickém centru Prahy. Výjimečný komfort a dokonalý servis od roku 2008.</p>
+    </div>
+    <div class="paticka-sloupec">
+      <h2>Navigace</h2>
+      <ul>
+        <li><a href="../index.html">Úvod</a></li>
+        <li><a href="pokoje.html">Pokoje &amp; Suity</a></li>
+        <li><a href="restaurace.html">Restaurace</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+      </ul>
+    </div>
+    <div class="paticka-sloupec">
+      <h2>Rezervace</h2>
+      <ul>
+        <li><a href="kontakt.html">Online rezervace</a></li>
+        <li><a href="tel:+420221000111">Telefon 24/7</a></li>
+        <li><a href="mailto:rezervace@auragold.cz">E-mail</a></li>
+        <li><a href="pokoje.html">Ceník pokojů</a></li>
+      </ul>
+    </div>
+    <div class="paticka-sloupec">
+      <h2>Kontakt</h2>
+      <ul>
+        <li><a href="kontakt.html">Malostranské nám. 12</a></li>
+        <li><a href="kontakt.html">118 00 Praha 1</a></li>
+        <li><a href="tel:+420221000111">+420 221 000 111</a></li>
+        <li><a href="mailto:info@auragold.cz">info@auragold.cz</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="paticka-spodek">
+    <p>© 2024 AuraGold Hotel Praha. Všechna práva vyhrazena. | Poslední aktualizace: prosinec 2024 | <a href="mailto:info@auragold.cz">info@auragold.cz</a></p>
+    <p class="poznamka-student">Studentský zápočtový projekt – předmět TNPW1 | Univerzita Hradec Králové</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('hamburger').addEventListener('click', () => {
+    document.getElementById('hlavni-nav').classList.toggle('otevrena');
+  });
+
+  document.getElementById('rezervacni-formular').addEventListener('submit', function(e) {
+    e.preventDefault();
+    const povinne = this.querySelectorAll('[required]');
+    let ok = true;
+    povinne.forEach(pole => {
+      if (!pole.value.trim()) {
+        ok = false;
+        pole.style.borderColor = '#a03030';
+      } else {
+        pole.style.borderColor = '';
+      }
+    });
+    if (ok) {
+      this.style.display = 'none';
+      document.getElementById('uspech-zprava').classList.add('zobrazena');
+    }
+  });
+</script>
+</body>
+</html>
